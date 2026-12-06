@@ -1,3 +1,10 @@
+## [0.2.18](https://github.com/OpenDisplayEval/display-report/compare/v0.2.17...v0.2.18) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** bump filelock from 4.2.1 to 4.3.0 ([#83](https://github.com/OpenDisplayEval/display-report/issues/83)) ([e53439c](https://github.com/OpenDisplayEval/display-report/commit/e53439c3767d1ed037b9fa291f430e2e3d51c6fc))
+
 ## [0.2.17](https://github.com/OpenDisplayEval/display-report/compare/v0.2.16...v0.2.17) (2026-11-26)
 
 
