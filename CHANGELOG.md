@@ -1,3 +1,10 @@
+## [0.2.19](https://github.com/OpenDisplayEval/display-report/compare/v0.2.18...v0.2.19) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump pandas ([#85](https://github.com/OpenDisplayEval/display-report/issues/85)) ([2575689](https://github.com/OpenDisplayEval/display-report/commit/257568979469dbd149d68e12f74c4a1a104e9955))
+
 ## [0.2.18](https://github.com/OpenDisplayEval/display-report/compare/v0.2.17...v0.2.18) (2026-12-06)
 
 
