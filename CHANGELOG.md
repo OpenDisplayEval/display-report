@@ -1,3 +1,10 @@
+## [0.2.20](https://github.com/OpenDisplayEval/display-report/compare/v0.2.19...v0.2.20) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump the uv-minor-and-patch group with 2 updates ([#86](https://github.com/OpenDisplayEval/display-report/issues/86)) ([9aeb47b](https://github.com/OpenDisplayEval/display-report/commit/9aeb47b83d61fd7d19b96209bfdeb84b79989d46))
+
 ## [0.2.19](https://github.com/OpenDisplayEval/display-report/compare/v0.2.18...v0.2.19) (2026-12-10)
 
 
