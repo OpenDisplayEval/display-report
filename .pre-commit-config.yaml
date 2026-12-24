@@ -1,12 +1,12 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix]
       - id: ruff-format
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.6.0
+    rev: v10.7.0
     hooks:
       - id: cspell
         # The current LTS line, as the spellcheck job runs. Left to choose,
